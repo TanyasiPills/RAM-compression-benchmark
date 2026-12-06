@@ -1,0 +1,24 @@
+{
+  "kernel": "7.0.0-44-generic",
+  "cpu": "AMD Ryzen 5 3600 6-Core Processor",
+  "logical_cpus": 3,
+  "mem_total_mb": 3398,
+  "governor": "n/a",
+  "os": "Ubuntu 26.04.1 LTS",
+  "storage": "NAME  ROTA  SIZE MODEL\nloop0    1 66.8M \nloop1    1  1.5M \nloop2    1 50.1M \nsda      1   30G VBOX HARDDISK\nsr0      0 1024M VBOX CD-ROM\nzram0    0    8G \n",
+  "python": "3.14.4",
+  "settings": {
+    "swappiness": 100,
+    "swap_size_gb": 8,
+    "zswap_pool_pct": 20,
+    "budget_mb": 1024,
+    "ops": 200000,
+    "ratios": [
+      0.8,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "reps": 10
+  }
+}
